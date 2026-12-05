@@ -1,0 +1,16 @@
+{
+  "name": "student-support-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "REST API for the Student Support Ticket System",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

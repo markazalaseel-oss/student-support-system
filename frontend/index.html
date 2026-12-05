@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Support Tickets</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Student Support</div>
+    <nav id="nav"></nav>
+    <label class="who">Signed in as
+      <select id="user-select"></select>
+    </label>
+  </header>
+
+  <p id="flash" class="notice error-notice" role="alert" hidden></p>
+  <main id="main"></main>
+
+  <footer class="foot">
+    MVP demo. Tickets are stored on the server, so every browser sees the same data.
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/submit.js"></script>
+  <script src="js/tracking.js"></script>
+  <script src="js/comments.js"></script>
+</body>
+</html>
